@@ -1,0 +1,33 @@
+[1.888s] Invoking command in '/home/student/1D_ws/src/p_controller': PYTHONPATH=/home/student/1D_ws/build/p_controller/prefix_override:/home/student/1D_ws/install/p_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/p_controller build --build-base /home/student/1D_ws/build/p_controller/build install --record /home/student/1D_ws/build/p_controller/install.log --single-version-externally-managed
+[2.247s] running egg_info
+[2.248s] writing ../../build/p_controller/p_controller.egg-info/PKG-INFO
+[2.260s] writing dependency_links to ../../build/p_controller/p_controller.egg-info/dependency_links.txt
+[2.260s] writing entry points to ../../build/p_controller/p_controller.egg-info/entry_points.txt
+[2.261s] writing requirements to ../../build/p_controller/p_controller.egg-info/requires.txt
+[2.261s] writing top-level names to ../../build/p_controller/p_controller.egg-info/top_level.txt
+[2.269s] reading manifest file '../../build/p_controller/p_controller.egg-info/SOURCES.txt'
+[2.271s] adding license file 'LICENSE'
+[2.272s] writing manifest file '../../build/p_controller/p_controller.egg-info/SOURCES.txt'
+[2.272s] running build
+[2.272s] running build_py
+[2.276s] copying p_controller/controller.py -> /home/student/1D_ws/build/p_controller/build/lib/p_controller
+[2.276s] running install
+[2.278s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[2.279s]   warnings.warn(
+[2.279s] running install_lib
+[2.281s] copying /home/student/1D_ws/build/p_controller/build/lib/p_controller/controller.py -> /home/student/1D_ws/install/p_controller/lib/python3.10/site-packages/p_controller
+[2.284s] byte-compiling /home/student/1D_ws/install/p_controller/lib/python3.10/site-packages/p_controller/controller.py to controller.cpython-310.pyc
+[2.287s]   File "/home/student/1D_ws/install/p_controller/lib/python3.10/site-packages/p_controller/controller.py", line 69
+[2.287s]     		elif (self.curr_val > 0):
+[2.287s]     		^^^^
+[2.287s] SyntaxError: invalid syntax
+[2.287s] 
+[2.287s] running install_data
+[2.293s] running install_egg_info
+[2.296s] removing '/home/student/1D_ws/install/p_controller/lib/python3.10/site-packages/p_controller-0.0.0-py3.10.egg-info' (and everything under it)
+[2.297s] Copying ../../build/p_controller/p_controller.egg-info to /home/student/1D_ws/install/p_controller/lib/python3.10/site-packages/p_controller-0.0.0-py3.10.egg-info
+[2.300s] running install_scripts
+[2.333s] Installing controller script to /home/student/1D_ws/install/p_controller/lib/p_controller
+[2.336s] Installing spawn_robot script to /home/student/1D_ws/install/p_controller/lib/p_controller
+[2.338s] writing list of installed files to '/home/student/1D_ws/build/p_controller/install.log'
+[2.381s] Invoked command in '/home/student/1D_ws/src/p_controller' returned '0': PYTHONPATH=/home/student/1D_ws/build/p_controller/prefix_override:/home/student/1D_ws/install/p_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/p_controller build --build-base /home/student/1D_ws/build/p_controller/build install --record /home/student/1D_ws/build/p_controller/install.log --single-version-externally-managed

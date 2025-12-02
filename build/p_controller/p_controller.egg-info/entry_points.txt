@@ -1,0 +1,6 @@
+[console_scripts]
+controller = p_controller.controller:main
+drive = p_controller.laserdrive:main
+scan = p_controller.laser:main
+spawn_robot = p_controller.spawn_robot:main
+

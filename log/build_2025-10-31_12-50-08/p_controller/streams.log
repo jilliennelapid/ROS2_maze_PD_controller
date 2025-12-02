@@ -1,0 +1,29 @@
+[0.999s] Invoking command in '/home/student/hover_ws/src/p_controller': PYTHONPATH=/home/student/hover_ws/build/p_controller/prefix_override:/home/student/hover_ws/install/p_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/p_controller build --build-base /home/student/hover_ws/build/p_controller/build install --record /home/student/hover_ws/build/p_controller/install.log --single-version-externally-managed
+[1.558s] running egg_info
+[1.559s] writing ../../build/p_controller/p_controller.egg-info/PKG-INFO
+[1.561s] writing dependency_links to ../../build/p_controller/p_controller.egg-info/dependency_links.txt
+[1.564s] writing entry points to ../../build/p_controller/p_controller.egg-info/entry_points.txt
+[1.564s] writing requirements to ../../build/p_controller/p_controller.egg-info/requires.txt
+[1.581s] writing top-level names to ../../build/p_controller/p_controller.egg-info/top_level.txt
+[1.587s] reading manifest file '../../build/p_controller/p_controller.egg-info/SOURCES.txt'
+[1.587s] adding license file 'LICENSE'
+[1.588s] writing manifest file '../../build/p_controller/p_controller.egg-info/SOURCES.txt'
+[1.591s] running build
+[1.591s] running build_py
+[1.591s] copying p_controller/controller.py -> /home/student/hover_ws/build/p_controller/build/lib/p_controller
+[1.592s] running install
+[1.593s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[1.593s]   warnings.warn(
+[1.593s] running install_lib
+[1.594s] copying /home/student/hover_ws/build/p_controller/build/lib/p_controller/controller.py -> /home/student/hover_ws/install/p_controller/lib/python3.10/site-packages/p_controller
+[1.596s] byte-compiling /home/student/hover_ws/install/p_controller/lib/python3.10/site-packages/p_controller/controller.py to controller.cpython-310.pyc
+[1.601s] running install_data
+[1.603s] running install_egg_info
+[1.607s] removing '/home/student/hover_ws/install/p_controller/lib/python3.10/site-packages/p_controller-0.0.0-py3.10.egg-info' (and everything under it)
+[1.607s] Copying ../../build/p_controller/p_controller.egg-info to /home/student/hover_ws/install/p_controller/lib/python3.10/site-packages/p_controller-0.0.0-py3.10.egg-info
+[1.609s] running install_scripts
+[1.660s] Installing controller script to /home/student/hover_ws/install/p_controller/lib/p_controller
+[1.667s] Installing drive script to /home/student/hover_ws/install/p_controller/lib/p_controller
+[1.667s] Installing spawn_robot script to /home/student/hover_ws/install/p_controller/lib/p_controller
+[1.667s] writing list of installed files to '/home/student/hover_ws/build/p_controller/install.log'
+[1.714s] Invoked command in '/home/student/hover_ws/src/p_controller' returned '0': PYTHONPATH=/home/student/hover_ws/build/p_controller/prefix_override:/home/student/hover_ws/install/p_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/p_controller build --build-base /home/student/hover_ws/build/p_controller/build install --record /home/student/hover_ws/build/p_controller/install.log --single-version-externally-managed

@@ -1,0 +1,44 @@
+[0.000000] (-) TimerEvent: {}
+[0.002337] (p_controller) JobQueued: {'identifier': 'p_controller', 'dependencies': OrderedDict()}
+[0.002508] (p_controller) JobStarted: {'identifier': 'p_controller'}
+[0.101418] (-) TimerEvent: {}
+[0.206616] (-) TimerEvent: {}
+[0.312182] (-) TimerEvent: {}
+[0.418163] (-) TimerEvent: {}
+[0.520333] (-) TimerEvent: {}
+[0.624356] (-) TimerEvent: {}
+[0.701333] (p_controller) Command: {'cmd': ['/usr/bin/python3', 'setup.py', 'egg_info', '--egg-base', '../../build/p_controller', 'build', '--build-base', '/home/student/hover_ws/build/p_controller/build', 'install', '--record', '/home/student/hover_ws/build/p_controller/install.log', '--single-version-externally-managed'], 'cwd': '/home/student/hover_ws/src/p_controller', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'MAIL': '/var/mail/student', 'USER': 'student', 'XDG_SEAT': 'seat0', 'SSH_AGENT_PID': '1734', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/student', 'OLDPWD': '/home/student/hover_ws/src/p_controller/p_controller', 'DESKTOP_SESSION': 'xfce', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'HUSHLOGIN': 'FALSE', 'ROS_PYTHON_VERSION': '3', 'SYSTEMD_EXEC_PID': '944', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'COLCON_PREFIX_PATH': '/home/student/hover_ws/install:/home/student/Desktop/class_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'student', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '1', 'ROS_LOCALHOST_ONLY': '0', 'WINDOWPATH': '1', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/ros2class:@/tmp/.ICE-unix/1654,unix/ros2class:/tmp/.ICE-unix/1654', 'XDG_MENU_PREFIX': 'xfce-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/6760346d_296c_4c0a_b911_b3573cf9b234', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0.0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'XFCE', 'RMW_IMPLEMENTATION': 'rmw_fastrtps_cpp', 'XAUTHORITY': '/home/student/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.37', 'SSH_AUTH_SOCK': '/tmp/ssh-XXXXXXXupbdz/agent.1654', 'AMENT_PREFIX_PATH': '/home/student/hover_ws/install/p_controller:/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'XDG_VTNR': '1', 'PWD': '/home/student/hover_ws/build/p_controller', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/xfce4:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'PYTHONPATH': '/home/student/hover_ws/build/p_controller/prefix_override:/home/student/hover_ws/install/p_controller/lib/python3.10/site-packages:/home/student/hover_ws/install/p_controller/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[0.730217] (-) TimerEvent: {}
+[0.843194] (-) TimerEvent: {}
+[0.947984] (-) TimerEvent: {}
+[0.959711] (p_controller) StdoutLine: {'line': b'running egg_info\n'}
+[0.963936] (p_controller) StdoutLine: {'line': b'writing ../../build/p_controller/p_controller.egg-info/PKG-INFO\n'}
+[0.966499] (p_controller) StdoutLine: {'line': b'writing dependency_links to ../../build/p_controller/p_controller.egg-info/dependency_links.txt\n'}
+[0.967731] (p_controller) StdoutLine: {'line': b'writing entry points to ../../build/p_controller/p_controller.egg-info/entry_points.txt\n'}
+[0.967882] (p_controller) StdoutLine: {'line': b'writing requirements to ../../build/p_controller/p_controller.egg-info/requires.txt\n'}
+[0.968382] (p_controller) StdoutLine: {'line': b'writing top-level names to ../../build/p_controller/p_controller.egg-info/top_level.txt\n'}
+[0.971144] (p_controller) StdoutLine: {'line': b"reading manifest file '../../build/p_controller/p_controller.egg-info/SOURCES.txt'\n"}
+[0.971583] (p_controller) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[0.972238] (p_controller) StdoutLine: {'line': b"writing manifest file '../../build/p_controller/p_controller.egg-info/SOURCES.txt'\n"}
+[0.972437] (p_controller) StdoutLine: {'line': b'running build\n'}
+[0.972515] (p_controller) StdoutLine: {'line': b'running build_py\n'}
+[0.973123] (p_controller) StdoutLine: {'line': b'copying p_controller/controller.py -> /home/student/hover_ws/build/p_controller/build/lib/p_controller\n'}
+[0.973634] (p_controller) StdoutLine: {'line': b'running install\n'}
+[0.973939] (p_controller) StderrLine: {'line': b'/usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.\n'}
+[0.974049] (p_controller) StderrLine: {'line': b'  warnings.warn(\n'}
+[0.974553] (p_controller) StdoutLine: {'line': b'running install_lib\n'}
+[0.975576] (p_controller) StdoutLine: {'line': b'copying /home/student/hover_ws/build/p_controller/build/lib/p_controller/controller.py -> /home/student/hover_ws/install/p_controller/lib/python3.10/site-packages/p_controller\n'}
+[0.976399] (p_controller) StdoutLine: {'line': b'byte-compiling /home/student/hover_ws/install/p_controller/lib/python3.10/site-packages/p_controller/controller.py to controller.cpython-310.pyc\n'}
+[0.978751] (p_controller) StdoutLine: {'line': b'running install_data\n'}
+[0.979456] (p_controller) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.981262] (p_controller) StdoutLine: {'line': b"removing '/home/student/hover_ws/install/p_controller/lib/python3.10/site-packages/p_controller-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[0.981479] (p_controller) StdoutLine: {'line': b'Copying ../../build/p_controller/p_controller.egg-info to /home/student/hover_ws/install/p_controller/lib/python3.10/site-packages/p_controller-0.0.0-py3.10.egg-info\n'}
+[0.982696] (p_controller) StdoutLine: {'line': b'running install_scripts\n'}
+[1.005845] (p_controller) StdoutLine: {'line': b'Installing controller script to /home/student/hover_ws/install/p_controller/lib/p_controller\n'}
+[1.006051] (p_controller) StdoutLine: {'line': b'Installing drive script to /home/student/hover_ws/install/p_controller/lib/p_controller\n'}
+[1.011399] (p_controller) StdoutLine: {'line': b'Installing spawn_robot script to /home/student/hover_ws/install/p_controller/lib/p_controller\n'}
+[1.012902] (p_controller) StdoutLine: {'line': b"writing list of installed files to '/home/student/hover_ws/build/p_controller/install.log'\n"}
+[1.040772] (p_controller) CommandEnded: {'returncode': 0}
+[1.049017] (-) TimerEvent: {}
+[1.063848] (p_controller) JobEnded: {'identifier': 'p_controller', 'rc': 0}
+[1.064993] (-) EventReactorShutdown: {}

@@ -1,0 +1,7 @@
+/usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+  warnings.warn(
+  File "/home/student/hover_ws/install/p_controller/lib/python3.10/site-packages/p_controller/controller.py", line 344
+    		if ((self.currentDir == 0 or self.currentDir) == 3 and (self.forwardSum > 7 or self.backwardSum > 7):
+    		                                                                                                    ^
+SyntaxError: invalid syntax
+

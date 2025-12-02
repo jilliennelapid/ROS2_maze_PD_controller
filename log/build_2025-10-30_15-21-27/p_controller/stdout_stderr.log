@@ -1,0 +1,32 @@
+running egg_info
+writing ../../build/p_controller/p_controller.egg-info/PKG-INFO
+writing dependency_links to ../../build/p_controller/p_controller.egg-info/dependency_links.txt
+writing entry points to ../../build/p_controller/p_controller.egg-info/entry_points.txt
+writing requirements to ../../build/p_controller/p_controller.egg-info/requires.txt
+writing top-level names to ../../build/p_controller/p_controller.egg-info/top_level.txt
+reading manifest file '../../build/p_controller/p_controller.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/p_controller/p_controller.egg-info/SOURCES.txt'
+running build
+running build_py
+copying p_controller/controller.py -> /home/student/hover_ws/build/p_controller/build/lib/p_controller
+running install
+running install_lib
+/usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+  warnings.warn(
+copying /home/student/hover_ws/build/p_controller/build/lib/p_controller/controller.py -> /home/student/hover_ws/install/p_controller/lib/python3.10/site-packages/p_controller
+byte-compiling /home/student/hover_ws/install/p_controller/lib/python3.10/site-packages/p_controller/controller.py to controller.cpython-310.pyc
+running install_data
+running install_egg_info
+  File "/home/student/hover_ws/install/p_controller/lib/python3.10/site-packages/p_controller/controller.py", line 339
+    			elif (maxSumNode.data[0] == 0 and self.dontReturnDir != 0):
+    			^^^^
+SyntaxError: invalid syntax
+
+removing '/home/student/hover_ws/install/p_controller/lib/python3.10/site-packages/p_controller-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/p_controller/p_controller.egg-info to /home/student/hover_ws/install/p_controller/lib/python3.10/site-packages/p_controller-0.0.0-py3.10.egg-info
+running install_scripts
+Installing controller script to /home/student/hover_ws/install/p_controller/lib/p_controller
+Installing drive script to /home/student/hover_ws/install/p_controller/lib/p_controller
+Installing spawn_robot script to /home/student/hover_ws/install/p_controller/lib/p_controller
+writing list of installed files to '/home/student/hover_ws/build/p_controller/install.log'
